@@ -56,6 +56,9 @@ cache/
 *.flac
 *.m4a
 *.ogg
+!frontend/public/samples/*.mp3
+!frontend/public/samples/*.wav
+!frontend/public/samples/*.m4a
 
 # Model cache
 *.bin
@@ -66,9 +69,10 @@ cache/
 .DS_Store
 Thumbs.db
 
-# Logs
+# Logs & Eval reports
 *.log
 logs/
+backend/evals/reports/
 
 # Testing
 .coverage

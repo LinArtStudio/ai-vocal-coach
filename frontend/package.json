@@ -1,7 +1,7 @@
 {
-  "name": "vocal-critic-frontend",
+  "name": "vocal-coach-ai-frontend",
   "private": true,
-  "version": "1.0.0",
+  "version": "2.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -11,8 +11,7 @@
   "dependencies": {
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "lucide-react": "^0.303.0",
-    "wavesurfer.js": "^7.6.0"
+    "lucide-react": "^0.303.0"
   },
   "devDependencies": {
     "@types/react": "^18.2.43",
@@ -24,4 +23,3 @@
     "vite": "^5.0.10"
   }
 }
-

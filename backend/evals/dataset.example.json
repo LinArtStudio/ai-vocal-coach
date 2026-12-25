@@ -1,0 +1,49 @@
+{
+  "name": "vocal-coach-ai-golden-eval-starter",
+  "version": "1.0",
+  "description": "离线黄金评测样本集模板：默认内置 3 条 VocalSet 人声样本（可立即跑通），建议按下方结构扩充至 20-30 条真实录音（涵盖跑调、带伴奏、普通朗读、纯音乐、静音过短等边界样本）。",
+  "cases": [
+    {
+      "id": "vocalset-belt-01",
+      "audio_path": "frontend/public/samples/sample-belt.wav",
+      "expected_valid_singing": true,
+      "expected_category": "singing",
+      "singing_context": {
+        "source_type": "acappella",
+        "style": "power_belt",
+        "focus_goal": "high_notes"
+      },
+      "repeat_runs": 2,
+      "expected_keywords_any": ["高音", "共鸣", "支撑", "喉", "张力", "胸"],
+      "notes": "强混高音清唱样本：验证高音张力识别、时间戳零越界与同音频多次打分稳定性（极差 <= 0.4）。"
+    },
+    {
+      "id": "vocalset-breathy-02",
+      "audio_path": "frontend/public/samples/sample-breathy.wav",
+      "expected_valid_singing": true,
+      "expected_category": "singing",
+      "singing_context": {
+        "source_type": "acappella",
+        "style": "breathy_ballad",
+        "focus_goal": "breath"
+      },
+      "repeat_runs": 2,
+      "expected_keywords_any": ["气声", "气息", "闭合", "柔和", "漏气", "支撑"],
+      "notes": "气声清唱样本：验证抒情气声场景胶囊下的风格校准与气息点评相关性。"
+    },
+    {
+      "id": "vocalset-lyrical-03",
+      "audio_path": "frontend/public/samples/sample-lyrical.wav",
+      "expected_valid_singing": true,
+      "expected_category": "singing",
+      "singing_context": {
+        "source_type": "acappella",
+        "style": "pop",
+        "focus_goal": "expression"
+      },
+      "repeat_runs": 2,
+      "expected_keywords_any": ["乐句", "强弱", "动态", "连贯", "尾音", "气息"],
+      "notes": "抒情慢板乐句样本：验证动态起伏、乐句连贯性评价与时间锚点覆盖。"
+    }
+  ]
+}
